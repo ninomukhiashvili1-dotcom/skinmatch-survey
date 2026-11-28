@@ -1,0 +1,6 @@
+{
+  "name": "SkinMatch AI — მომხმარებელთა კვლევა",
+  "description": "სახის მოვლის პროდუქტების ინგრედიენტების შედარების AI პლატფორმის სტუდენტური კვლევა.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

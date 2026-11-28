@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Georgian", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif Georgian", "Noto Sans Georgian", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF9F6;
+    color: #1C231F;
+    font-family: "Noto Sans Georgian", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #FAF9F6;
+    color: #1C231F;
+    margin: 0;
+  }
+
+  ::selection {
+    background-color: rgba(45, 71, 57, 0.16);
+    color: #1C231F;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
